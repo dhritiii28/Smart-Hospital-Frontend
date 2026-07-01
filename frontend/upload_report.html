@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Upload Medical Report</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>🏥 HMS</h2>
+
+        <ul>
+
+            <li><a href="dashboard.html">🏠 Dashboard</a></li>
+
+            <li><a href="profile.html">👤 My Profile</a></li>
+
+            <li><a href="update_profile.html">✏ Update Profile</a></li>
+
+            <li><a href="upload_report.html">📄 Upload Report</a></li>
+
+        </ul>
+
+        <button id="logoutBtn">
+
+            Logout
+
+        </button>
+
+    </aside>
+
+    <main class="main-content">
+
+        <h1>Upload Medical Report</h1>
+
+        <div class="upload-card">
+
+            <div class="upload-icon">
+
+                📄
+
+            </div>
+
+            <h2>Select Your Report</h2>
+
+            <p>
+
+                Upload PDF, JPG, PNG or any medical report.
+
+            </p>
+
+            <input
+
+                type="file"
+
+                id="reportFile">
+
+            <br><br>
+
+            <button id="uploadBtn">
+
+                Upload Report
+
+            </button>
+
+            <div id="message" class="message-box"></div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="js/upload.js"></script>
+
+</body>
+
+</html>

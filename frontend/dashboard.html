@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>🏥 HMS</h2>
+
+        <ul>
+
+            <li><a href="dashboard.html">🏠 Dashboard</a></li>
+
+            <li><a href="profile.html">👤 View Profile</a></li>
+
+            <li><a href="update_profile.html">✏ Update Profile</a></li>
+
+            <li><a href="upload_report.html">📄 Upload Report</a></li>
+
+        </ul>
+
+        <button id="logoutBtn">Logout</button>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <h1 id="welcomeMessage">
+            Welcome
+        </h1>
+
+        <p>
+            Hospital Management System Dashboard
+        </p>
+
+        <div class="card-container">
+
+            <div class="dashboard-card" onclick="location.href='profile.html'">
+
+                👤
+
+                <h3>Profile</h3>
+
+                <p>View patient details</p>
+
+            </div>
+
+            <div class="dashboard-card" onclick="location.href='update_profile.html'">
+
+                ✏
+
+                <h3>Update Profile</h3>
+
+                <p>Edit your information</p>
+
+            </div>
+
+            <div class="dashboard-card" onclick="location.href='upload_report.html'">
+
+                📄
+
+                <h3>Upload Report</h3>
+
+                <p>Upload medical reports</p>
+
+            </div>
+
+            <div class="dashboard-card" id="protectedCard">
+
+                🔒
+
+                <h3>Verify Token</h3>
+
+                <p>Check authentication</p>
+
+            </div>
+
+        </div>
+
+        <div id="protectedMessage"></div>
+
+    </main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+
+</html>
